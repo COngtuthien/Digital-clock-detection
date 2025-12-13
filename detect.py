@@ -44,7 +44,7 @@ def parse_time_from_detections(result):
 
 
 def main():
-    model = YOLO("best.pt")   # weight bạn đã train
+    model = YOLO("best2.pt")   # weight bạn đã train
 
     cap = cv2.VideoCapture(0)
 
